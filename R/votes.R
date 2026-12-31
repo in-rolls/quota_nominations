@@ -45,7 +45,7 @@ d$Year <- factor(d$Year)
 estimate <- function(name, y) {
   fit <- lm(y ~ w.reswomen + w.acno + Year, data = d)
   stopifnot(nobs(fit) == 229)
-  se <- sqrt(vcovCR(fit, cluster = d$w.acno, type = "CR0")[2, 2])
+  se <- sqrt(clubSandwich::vcovCR(fit, cluster = d$w.acno, type = "CR0")[2, 2])
   data.frame(
     outcome = name, base = mean(y[d$w.reswomen == 1]),
     b = unname(coef(fit)[2]), se = se
