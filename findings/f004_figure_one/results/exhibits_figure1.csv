@@ -1,0 +1,17 @@
+"gender","party","background","number","total","percat","Background","recount","denominator","all_percent","party_percent"
+"Men","Major parties","Local",55,2375,2.32,"Local",55,2619,2.10003818251241,8.23353293413174
+"Men","Major parties","Local+State",45,2375,1.89,"Local+State",45,2619,1.71821305841924,6.73652694610778
+"Men","Major parties","New",0,2375,0,"New",244,2619,9.31653302787323,36.5269461077844
+"Men","Major parties","State",324,2375,13.64,"State",324,2619,12.3711340206186,48.502994011976
+"Men","Small parties or Independents","Local",139,2375,5.85,"Local",139,2619,5.307369224895,7.1245515120451
+"Men","Small parties or Independents","Local+State",28,2375,1.18,"Local+State",28,2619,1.06911034746086,1.43516145566376
+"Men","Small parties or Independents","New",1616,2375,68.04,"New",1616,2619,61.7029400534555,82.8293182983086
+"Men","Small parties or Independents","State",168,2375,7.07,"State",168,2619,6.41466208476518,8.61096873398257
+"Women","Major parties","Local",16,278,5.76,"Local",16,278,5.75539568345324,23.1884057971014
+"Women","Major parties","Local+State",5,278,1.8,"Local+State",5,278,1.79856115107914,7.2463768115942
+"Women","Major parties","New",32,278,11.51,"New",32,278,11.5107913669065,46.3768115942029
+"Women","Major parties","State",16,278,5.76,"State",16,278,5.75539568345324,23.1884057971014
+"Women","Small parties or Independents","Local",22,278,7.91,"Local",22,278,7.9136690647482,10.5263157894737
+"Women","Small parties or Independents","Local+State",4,278,1.44,"Local+State",4,278,1.43884892086331,1.91387559808612
+"Women","Small parties or Independents","New",173,278,62.23,"New",173,278,62.2302158273381,82.7751196172249
+"Women","Small parties or Independents","State",10,278,3.6,"State",10,278,3.59712230215827,4.78468899521531
