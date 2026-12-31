@@ -1,0 +1,20 @@
+"Year","AC","Candidate","Party","previous_state","municipal_year","ward","local","local_party","age_difference"
+2008,60,"Deepika Khullar","INC",FALSE,2007,"Anarkali","Deepika Khullar","IND",NA
+2013,10,"Sushila Kumari","BJP",FALSE,2012,"SULTANPURI EAST","SUSHILA KUMARI","BJP",1
+2013,22,"Farhana Anjum","AAAP",FALSE,2012,"IDGAH ROAD","FARHANA ANJUM","RLD",0
+2013,24,"Poornima Vidyarthi","BJP",FALSE,2007,"Baljit Nagar","Poornima Vidyarthi","BJP",NA
+2013,24,"Poornima Vidyarthi","BJP",FALSE,2012,"EAST PATEL NAGAR","POORNIMA VIDYARTHI","BJP",0
+2013,29,"Amrita Dhawan","INC",FALSE,2012,"VIKASPURI EAST","AMRITA DHAWAN","INC",0
+2013,3,"Rajni Abbi","BJP",FALSE,2012,"MUKHARJEE NAGAR","RAJNI ABBI","BJP",1
+2013,43,"Ms. Arti Mehra","BJP",FALSE,2007,"Hauz Khas","Arti Mehra","BJP",NA
+2015,14,"Rekha Gupta","BJP",FALSE,2007,"Pitampura North","Rekha Gupta","BJP",NA
+2015,14,"Rekha Gupta","BJP",FALSE,2012,"PITAMPURA NORTH","REKHA GUPTA","BJP",0
+2015,3,"Rajni Abbi","BJP",TRUE,2012,"MUKHARJEE NAGAR","RAJNI ABBI","BJP",0
+2015,43,"Dr. Nandani Sharma","BJP",FALSE,2012,"VILLAGE HAUZ RANI","NANDANI SHARMA","BJP",-1
+2015,8,"Reeta","INC",TRUE,2012,"NILOTHI","REETA","IND",0
+2020,14,"Rekha Gupta","BJP",TRUE,2012,"PITAMPURA NORTH","REKHA GUPTA","BJP",0
+2020,14,"Rekha Gupta","BJP",TRUE,2007,"Pitampura North","Rekha Gupta","BJP",NA
+2020,27,"a Dhanwati Chandela a","AAAP",TRUE,2017,"VISHNU GARDEN","A DHANWATI CHANDELA A","INC",NA
+2020,3,"Amar Lata Sangwan","INC",FALSE,2017,"TIMARPUR","AMAR LATA SANGWAN","INC",NA
+2020,3,"Amar Lata Sangwan","INC",FALSE,2012,"TIMARPUR","AMAR LATA SANGWAN","IND",NA
+2020,55,"Kiran","BJP",FALSE,2017,"MAYUR VIHAR PHASE-I","KIRAN","BJP",NA
