@@ -1,0 +1,32 @@
+i,yr,local,y,ac,pos,Candidate,sex,Sex,rival_rank,rival,signal,same_state_key
+2224,2007,Anil  Kumar,2008,16,13,Anil Kumar,M,M,12,Anil Kumar,exact,True
+5250,2017,ANITA BABBAR,2008,29,8,Anita Babbar,F,F,2,Dr. Anita Babbar,exact,True
+2688,2012,ANITA BABBAR,2008,29,8,Anita Babbar,F,F,2,Dr. Anita Babbar,exact,True
+134,2007,Dr. Anita Babbar,2008,29,8,Anita Babbar,F,F,2,Dr. Anita Babbar,exact,True
+3380,2012,A.K. GUPTA,2008,49,5,A.k.gupta,M,M,1,Dr. S.c.l.gupta,subset,False
+690,2007,Devender Yadav,2008,5,11,Devender Yadav,M,M,1,Devender Yadav,exact,True
+2086,2007,Bijender Singh,2013,11,10,Bijender Singh,M,M,2,Dr. Bijender Singh,exact,True
+7123,2017,JAI PARKASH,2013,19,5,Jai Parkash,M,M,2,Jai Parkash,exact,True
+4888,2012,SATISH KUMAR DHAWAN,2013,21,19,Satish Kumar Dhawan,M,M,14,Satish,subset,False
+427,2007,Ajit Singh,2013,35,5,Ajit Singh,M,M,1,Ajeet Singh Kharkhari,subset,False
+390,2007,Ajit Singh,2013,35,5,Ajit Singh,M,M,1,Ajeet Singh Kharkhari,subset,False
+2692,2012,DULI CHAND,2015,29,11,Duli Chand,M,M,3,Duli Chand Lohia,subset,False
+140,2007,Duli Chand,2015,29,11,Duli Chand,M,M,3,Duli Chand Lohia,subset,False
+2695,2012,JARNAIL SINGH,2015,29,4,Jarnail Singh,M,M,1,Jarnail Singh,exact,True
+427,2007,Ajit Singh,2015,35,13,Ajit Singh,M,M,3,Ajeet Singh Kharkhari,subset,False
+390,2007,Ajit Singh,2015,35,13,Ajit Singh,M,M,3,Ajeet Singh Kharkhari,subset,False
+6116,2017,BHARAT SINGH,2015,35,7,Bharat Singh,M,M,2,Bharat Singh,exact,True
+406,2007,Bharat Singh,2015,35,7,Bharat Singh,M,M,2,Bharat Singh,exact,True
+690,2007,Devender Yadav,2015,5,11,Devender Yadav,M,M,2,Devender Yadav,exact,True
+3450,2012,SH. SACHIN,2015,52,3,Sachin,M,M,8,Sachin Kumar,subset,False
+3939,2012,PREETI,2015,62,10,Preeti,F,F,4,Behen Preeti,subset,False
+3939,2012,PREETI,2015,62,10,Preeti,F,F,9,Preeti,exact,True
+5638,2017,PREETI,2015,62,10,Preeti,F,F,4,Behen Preeti,subset,False
+5638,2017,PREETI,2015,62,10,Preeti,F,F,9,Preeti,exact,True
+1412,2007,Preeti,2015,62,10,Preeti,F,F,4,Behen Preeti,subset,False
+1412,2007,Preeti,2015,62,10,Preeti,F,F,9,Preeti,exact,True
+2273,2007,Sh. Rajesh Gupta,2020,17,6,Rajesh Gupta,M,M,1,Rajesh Gupta,exact,True
+2695,2012,JARNAIL SINGH,2020,29,6,Jarnail Singh,M,M,1,Jarnail Singh,exact,True
+2695,2012,JARNAIL SINGH,2020,29,6,Jarnail Singh,M,M,4,Jarnail Singh,exact,True
+5405,2017,VIJAY KUMAR BHAGAT,2020,5,2,Vijay Kumar Bhagat,M,M,7,Vijay Kumar,subset,False
+690,2007,Devender Yadav,2020,5,3,Devender Yadav,M,M,11,Devender Singh Yadav,subset,False
