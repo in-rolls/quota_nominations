@@ -1,0 +1,22 @@
+Package: quotaNominations
+Type: Project
+Title: Replicate Delhi Assembly Nominations
+Version: 0.0.1
+Imports:
+    clubSandwich,
+    digest,
+    dplyr,
+    ggplot2,
+    gridExtra,
+    haven,
+    jsonlite,
+    lmtest,
+    psych,
+    readxl,
+    renv,
+    sandwich,
+    sjlabelled,
+    stargazer,
+    stringr,
+    tibble,
+    xml2
