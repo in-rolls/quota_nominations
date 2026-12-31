@@ -1,0 +1,9 @@
+"ACNumber","ElectionYear","CommonName","MCDCandidateName","Year","Candidate","Sex","Party","Position","reviewed_link"
+32,2012,"128","deshraj raghav",2013,"Desh Raj Raghav","M","AAAP",3,TRUE
+44,2012,"168","anil kumar sharma",2020,"Anil Kumar Sharma","M","BJP",2,FALSE
+44,2012,"168","anil kumar sharma",2015,"Anil Kumar Sharma","M","BJP",2,FALSE
+44,2012,"168","anil kumar sharma",2013,"Anil Kumar Sharma","M","BJP",1,TRUE
+44,2007,"167","anil kumar sharma",2020,"Anil Kumar Sharma","M","BJP",2,FALSE
+44,2007,"167","anil kumar sharma",2015,"Anil Kumar Sharma","M","BJP",2,FALSE
+44,2007,"167","anil kumar sharma",2013,"Anil Kumar Sharma","M","BJP",1,FALSE
+44,2012,"166","parmila tokas",2015,"Parmila Tokas","F","AAAP",1,TRUE
