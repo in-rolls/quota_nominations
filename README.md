@@ -45,6 +45,8 @@ The ranking prioritizes changes to the central question and evidence about advan
 
 ## Sensitivity analyses and source checks
 
+* [Table 4 column note](findings/f031_table_four_note/README.md) · [Issue 65](https://github.com/in-rolls/quota_nominations/issues/65) · [PR 66](https://github.com/in-rolls/quota_nominations/pull/66) · The note reverses indicators and percentages. All four estimates reproduce.
+
 * [Influence of individual observations](findings/f013_influence/README.md) · [Issue 26](https://github.com/in-rolls/quota_nominations/issues/26) · [PR 27](https://github.com/in-rolls/quota_nominations/pull/27) — Omitting one constituency at a time leaves Table 4.3 positive, between 4.33 and 6.60 points. A changed candidate link is a different exercise.
 * [Party comparisons](findings/f016_party_comparison/README.md) · [Issue 32](https://github.com/in-rolls/quota_nominations/issues/32) · [PR 33](https://github.com/in-rolls/quota_nominations/pull/33) — The pooled estimate is 10.20 points. The BJP estimate is 12.65 points and the estimate for any other major party is 0.12 points. Four overlapping races explain why these do not sum.
 * [Winner identifiers](findings/f003_winner_ids/README.md) · [Issue 6](https://github.com/in-rolls/quota_nominations/issues/6) · [PR 7](https://github.com/in-rolls/quota_nominations/pull/7) — Reviewing nine transitions raises observed returns from 9 to 12 of 12 female winning candidacies and from 158 to 164 of 198 male winning candidacies. Eleven of the women returned on major tickets and ten with the same party.
@@ -69,7 +71,7 @@ For check 22 only, save the [archived Delhi nomination summary](https://web.arch
 
 Use R with the [locked packages](renv.lock), jq, Git, curl and shasum. From the project root run `make restore` and `make reproduce`. Restoration prefers a sibling [local_elections archive](https://github.com/in-rolls/local_elections/tree/4d04fe996fcf1553db9b5df4a525264d18824f34) and falls back to Dataverse. Files are checked against SHA-256 digests. Original data and working copies stay in ignored storage. The lock records the review environment. A fresh download of every package has not been tested.
 
-Run `make check` for all 30 checks and compare their results with Git. Each folder also has a `run.sh` entry point. The party check reads the promotion ledger and the Tilak Nagar exercise reuses the Tokas helper. [The runner](run_checks.sh) orders them. The analysis environment is locked with renv. Python 3.10+, Poppler and these sibling sources support the additional checks.
+Run `make check` for all 31 checks and compare their results with Git. Each folder also has a `run.sh` entry point. The party check reads the promotion ledger and the Tilak Nagar exercise reuses the Tokas helper. [The runner](run_checks.sh) orders them. The analysis environment is locked with renv. Python 3.10+, Poppler and these sibling sources support the additional checks.
 
 | Input | Used for |
 |---|---|
