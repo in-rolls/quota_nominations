@@ -8,7 +8,7 @@ Page 526 describes an individual candidate’s chances.
 
 ![The text describes a more than fivefold difference in securing nominations](promotion_claim.png)
 
-Table 4 on p. 527 reports 229 constituency elections. Its note reverses the odd and even columns. The headings match the data. Columns 1 and 3 record whether anyone qualifies. Columns 2 and 4 divide qualifying candidacies by all ballot rows in that state race.
+Table 4 on p. 527 reports 229 constituency elections. Its [note reverses the odd and even columns](../findings/f031_table_four_note/README.md). The headings match the data. Columns 1 and 3 record whether anyone qualifies. Columns 2 and 4 divide qualifying candidacies by all ballot rows in that state race.
 
 ![Table 4 including baseline means, sample sizes and the column note](promotion_table.png)
 
