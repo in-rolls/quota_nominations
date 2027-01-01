@@ -14,10 +14,12 @@ The table reports **7,530**. This is supporting evidence for identity checks, no
 
 There are 1,748 filings and 1,124 distinct combinations of constituency, name, party, sex and age. Serials 659 and 660 have the same five fields in constituency 20. They do not demonstrate candidacy in two seats.
 
-The [official summary](sources/2013/A02CandDtls.pdf#page=61) is a filing snapshot. The record key is the statewide serial. Page 21 skips a local serial while statewide numbering continues. The check preserves this gap and verifies all 157 pages. Distinct field combinations do not identify distinct people. [Archived availability response](sources/2013/availability.json).
+The [official summary](../../evidence/filings.png) is a filing snapshot. The record key is the statewide serial. Page 21 skips a local serial while statewide numbering continues. The check preserves this gap and verifies all 157 pages. Distinct field combinations do not identify distinct people. [Archived availability response](sources/2013/availability.json).
 
 ## Reproduce
 
 Run `make reproduce` from the repository root, then `sh findings/f022_nomination_papers/run.sh`. See the [study instructions](../../README.md) for external inputs. [Earlier review](https://github.com/in-rolls/delhi_careers/pull/46)
 
 [nominations.py](nominations.py) · [nomination_papers_2013.csv](results/nomination_papers_2013.csv) · [run.sh](run.sh)
+
+[Source excerpts and implications](../../evidence/README.md)
