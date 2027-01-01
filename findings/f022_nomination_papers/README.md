@@ -1,4 +1,4 @@
-# Archive the 2013 nomination papers and reproduce all 1,748 rows
+# Reproduce all 1,748 filings from the 2013 nomination summary
 
 ### Published evidence
 

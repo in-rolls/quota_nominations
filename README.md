@@ -1,5 +1,7 @@
 # Local political representation as a pathway to power
 
+[Source excerpts and implications](evidence/README.md)
+
 [AJPS article](https://doi.org/10.1111/ajps.12840) · [Dataverse V1](https://doi.org/10.7910/DVN/9XPV4I) · [Source manifest](upstream/dataverse_v1/README.md)
 
 ## Computational reproduction
@@ -62,6 +64,8 @@ The ranking prioritizes changes to the central question and evidence about advan
 * [Later election](findings/f029_followup/README.md) · [Issue 58](https://github.com/in-rolls/quota_nominations/issues/58) · [PR 59](https://github.com/in-rolls/quota_nominations/pull/59) — Seven of the eight women elected in 2020 have name matches in the 2025 results, including one explicitly expanded name. The original data end in 2020.
 
 ## Reproduce
+
+For check 22 only, save the [archived Delhi nomination summary](https://web.archive.org/web/20140115033534/http://www.ceodelhi.gov.in:80/OnlineERMS/WriteReadData/A02CandDtls.pdf) at `findings/f022_nomination_papers/sources/2013/A02CandDtls.pdf` before running `make check`. The [source manifest](findings/f022_nomination_papers/sources/2013/A02CandDtls.pdf.source.txt) specifies the required SHA-256. The full PDF includes residential addresses and stays local. The [filing extract](findings/f022_nomination_papers/results/nomination_papers_2013.csv) omits those fields.
 
 Use R with the [locked packages](renv.lock), jq, Git, curl and shasum. From the project root run `make restore` and `make reproduce`. Restoration prefers a sibling [local_elections archive](https://github.com/in-rolls/local_elections/tree/4d04fe996fcf1553db9b5df4a525264d18824f34) and falls back to Dataverse. Files are checked against SHA-256 digests. Original data and working copies stay in ignored storage. The lock records the review environment. A fresh download of every package has not been tested.
 
