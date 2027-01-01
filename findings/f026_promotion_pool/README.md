@@ -17,3 +17,5 @@ More eligible women can raise the probability of at least one nomination even if
 Run `make reproduce` from the repository root, then `sh findings/f026_promotion_pool/run.sh`. See the [study instructions](../../README.md) for external inputs.
 
 [check.R](check.R) · [career_boundary.csv](results/career_boundary.csv) · [career_events.csv](results/career_events.csv) · [career_pool.csv](results/career_pool.csv) · [career_pool_models.csv](results/career_pool_models.csv) · [career_screen.csv](results/career_screen.csv) · [run.sh](run.sh)
+
+[Published passage and table](../../evidence/ajps.md#promotion)

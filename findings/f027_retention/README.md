@@ -17,3 +17,5 @@ The original outcome requires a major ticket now and any earlier contest. [Conte
 Run `make reproduce` from the repository root, then `sh findings/f027_retention/run.sh`. See the [study instructions](../../README.md) for external inputs.
 
 [check.R](check.R) · [impact.csv](results/impact.csv) · [links.csv](results/links.csv) · [repeat15.csv](results/repeat15.csv) · [retention.csv](results/retention.csv) · [returns.csv](results/returns.csv) · [switch.csv](results/switch.csv) · [run.sh](run.sh)
+
+[Published passage and table](../../evidence/ajps.md#retention)

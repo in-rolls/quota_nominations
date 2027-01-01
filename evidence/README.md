@@ -1,8 +1,10 @@
 # Reading the Delhi candidate records
 
+[Promotion and retention in the published article, pp. 526–527](ajps.md)
+
 ## Which nominees appear in Figure 1?
 
-Tanushree Goyal, [Local political representation as a pathway to power](https://doi.org/10.1111/ajps.12840). These excerpts show the men's panel and legend from `4_Output/Figure1.pdf` in the [V1 replication deposit](https://doi.org/10.7910/DVN/9XPV4I). They document the deposited output. The typeset article may differ.
+Tanushree Goyal, [Local political representation as a pathway to power](https://doi.org/10.1111/ajps.12840). These excerpts show the men's panel and legend from `4_Output/Figure1.pdf` in the [V1 replication deposit](https://doi.org/10.7910/DVN/9XPV4I). They document the deposited output. The comparison uses the deposited chart.
 
 ![Men in the major-party and other-party groups](men.png)
 
